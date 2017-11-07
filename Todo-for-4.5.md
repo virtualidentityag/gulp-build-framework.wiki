@@ -11,3 +11,5 @@
 * change partial names to always include folder name
 
 * clean up tasks with /lib folder and imports
+
+* check why useref task is not always working
