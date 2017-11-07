@@ -1,4 +1,6 @@
 * create custom partial helper {{include partialname multipleVariables}}
+    * enable arrays and objects to be passed
+    * enable json files to be passed and parsed
 
 * redefine folder structure 
     * /pages
@@ -6,3 +8,6 @@
     * /scaffolding
     * /layouts
 
+* change partial names to always include folder name
+
+* clean up tasks with /lib folder and imports
