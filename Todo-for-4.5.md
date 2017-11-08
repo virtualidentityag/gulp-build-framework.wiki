@@ -14,5 +14,5 @@
 
 * check why useref task is not always working
     * appears to be an problem with line endings (https://github.com/jonkemp/gulp-useref/issues/124)
-    * ==> maybe add a check to see if useref worked properly
+    * ==> maybe add a check to see if useref worked properly or force correct line endings
 
