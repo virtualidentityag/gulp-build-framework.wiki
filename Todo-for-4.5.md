@@ -1,18 +1,18 @@
-* create custom partial helper {{include partialname multipleVariables}}
+[ ] create custom partial helper {{include partialname multipleVariables}}
     * enable arrays and objects to be passed
     * enable json files to be passed and parsed
 
-* redefine folder structure 
+[ ] redefine folder structure 
     * /pages
     * /components
     * /scaffolding
     * /layouts
 
-* change partial names to always include folder name
+[ ] change partial names to always include folder name
 
-* clean up tasks with /lib folder and imports
+[ ] clean up tasks with /lib folder and imports
 
-* check why useref task is not always working
+[ ] check why useref task is not always working
     * appears to be an problem with line endings (https://github.com/jonkemp/gulp-useref/issues/124)
     * ==> maybe add a check to see if useref worked properly or force correct line endings
 
