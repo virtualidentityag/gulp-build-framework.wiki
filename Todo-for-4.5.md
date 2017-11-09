@@ -16,3 +16,4 @@
     * appears to be an problem with line endings (https://github.com/jonkemp/gulp-useref/issues/124)
     * ==> maybe add a check to see if useref worked properly or force correct line endings
 
+* fix performance issue in handlebars task -> create hb stream partials only once or on changes
