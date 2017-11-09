@@ -19,3 +19,5 @@
 * fix performance issue in handlebars task -> create hb stream partials only once or on changes
 
 * Think about using frontmatter to extract YAML/JSON from pages header for meta information
+
+* global data object for all json datas
