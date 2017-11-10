@@ -28,3 +28,5 @@
 * change dependencies between /resources and /component folders, or at least change configuration of multiple resource folders
 
 * move icons to svg folder, adjust icon creation task
+
+* move configuration to js folder, remove _mock folder
