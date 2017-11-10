@@ -21,3 +21,5 @@
 * Think about using frontmatter to extract YAML/JSON from pages header for meta information
 
 * global data object for all json datas
+
+* image tasks, font tasks, ...? need to be distributed for each component (analog to js an css)
