@@ -26,3 +26,5 @@
 * image tasks, font tasks, ...? need to be distributed for each component (analog to js and css)
 
 * change dependencies between /resources and /component folders, or at least change configuration of multiple resource folders
+
+* move icons to svg folder, adjust icon creation task
