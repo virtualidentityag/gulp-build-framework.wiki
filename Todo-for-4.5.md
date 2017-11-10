@@ -8,7 +8,7 @@
     * /scaffolding
     * /layouts
 
-* change partial names to always include folder name
+* -change partial names to always include folder name-
 
 * clean up tasks with /lib folder and imports
 
