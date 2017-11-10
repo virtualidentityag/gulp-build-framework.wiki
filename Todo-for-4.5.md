@@ -12,6 +12,8 @@
 
 * clean up tasks with /lib folder and imports
 
+* check that all gulp.src() use `return` see https://github.com/gulpjs/gulp/blob/master/docs/recipes/running-tasks-in-series.md
+
 * check why useref task is not always working
     * appears to be an problem with line endings (https://github.com/jonkemp/gulp-useref/issues/124)
     * ==> maybe add a check to see if useref worked properly or force correct line endings
