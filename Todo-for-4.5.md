@@ -5,7 +5,7 @@
     
 * ==> maybe add a check to see if useref worked properly or force correct line endings (?)
 
-* create custom partial helper {{include partialname multipleVariables}}
+* create custom partial helper {{include partialname multipleVariables}} -- issue on github opened
     * enable arrays and objects to be passed
     * enable json files to be passed and parsed
 
