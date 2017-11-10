@@ -24,4 +24,6 @@
 
 * global data object for all json datas
 
-* image tasks, font tasks, ...? need to be distributed for each component (analog to js an css)
+* image tasks, font tasks, ...? need to be distributed for each component (analog to js and css)
+
+* change dependencies between /resources and /component folders, or at least change configuration of multiple resource folders
