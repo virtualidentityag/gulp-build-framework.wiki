@@ -2,6 +2,7 @@
 * DONE: global data object for all json files 
 * DONE: check why useref task is not always working
     * appears to be an problem with line endings (https://github.com/jonkemp/gulp-useref/issues/124)
+* DONE: global data object for all json datas
     
 * ==> maybe add a check to see if useref worked properly or force correct line endings (?)
 
@@ -22,8 +23,6 @@
 * fix performance issue in handlebars task -> create hb stream partials only once or on changes
 
 * Think about using frontmatter to extract YAML/JSON from pages header for meta information
-
-* global data object for all json datas
 
 * image tasks, font tasks, ...? need to be distributed for each component (analog to js and css)
 
