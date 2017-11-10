@@ -1,3 +1,10 @@
+* DONE: change partial names to always include folder name 
+* DONE: global data object for all json files 
+* DONE: check why useref task is not always working
+    * appears to be an problem with line endings (https://github.com/jonkemp/gulp-useref/issues/124)
+    
+* ==> maybe add a check to see if useref worked properly or force correct line endings (?)
+
 * create custom partial helper {{include partialname multipleVariables}}
     * enable arrays and objects to be passed
     * enable json files to be passed and parsed
@@ -8,15 +15,9 @@
     * /scaffolding
     * /layouts
 
-* -change partial names to always include folder name-
-
 * clean up tasks with /lib folder and imports
 
 * check that all gulp.src() use `return` see https://github.com/gulpjs/gulp/blob/master/docs/recipes/running-tasks-in-series.md
-
-* check why useref task is not always working
-    * appears to be an problem with line endings (https://github.com/jonkemp/gulp-useref/issues/124)
-    * ==> maybe add a check to see if useref worked properly or force correct line endings
 
 * fix performance issue in handlebars task -> create hb stream partials only once or on changes
 
