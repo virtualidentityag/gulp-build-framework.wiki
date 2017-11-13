@@ -17,7 +17,6 @@
     
 * create custom partial helper {{include partialname multipleVariables}} !! needs to have the same context, variables, and functionality as using {{> partialName }}
     * enable arrays and objects to be passed
-    * enable json files to be passed and parsed
 
 * clean up tasks with /lib folder and imports
 
