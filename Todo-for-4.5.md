@@ -21,11 +21,15 @@
 * clean up tasks with /lib folder and imports
 
 * fix performance issue in handlebars task -> create hb stream partials only once or on changes
+we can do that in 5.1 no structural change so low prio in my oppinion for 5.0
 
 * image tasks, font tasks, ...? need to be distributed for each component (analog to js and css)
 
 * change dependencies between /resources and /component folders, or at least change configuration of multiple resource folders
+Timo: what is the need for this task?
 
 * move icons to svg folder, adjust icon creation task -- TO DISCUSS: icons vs. svg - should not be in same folder because of font creation ==> add svg folder and copy tasks for /icons and /svg
+Timo: shouldnt we think about moving icons inside of the components folder? it is the most consequent way that icons a component needs are placed in the component folder so when you copy the component to another project the icons are included. If we do that we have to find solutions for duplicate icons which are placed and used in multiple components.
 
 * move configuration to js folder, remove _mock folder -- TO DISCUSS: practicality for backend when copying resources
+Timo: Where should _mocks be placed in the future? I see _mock is not the best place for configuration.js but js isnt a good solution too. Our "agreement" with backend vendors is: "you are not allowed to change anything in resources folders" if we have to saye "you are not allwed to change anything in resources, but configuration.js" it will weaken our "rules".
