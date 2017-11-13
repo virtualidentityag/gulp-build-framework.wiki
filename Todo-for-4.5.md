@@ -4,6 +4,11 @@
     * appears to be an problem with line endings (https://github.com/jonkemp/gulp-useref/issues/124)
 * DONE: global data object for all json datas
 * DONE: check that all gulp.src() use `return` see https://github.com/gulpjs/gulp/blob/master/docs/recipes/running-tasks-in-series.md
+* DONE: redefine folder structure 
+    * /pages
+    * /components
+    * /scaffolding
+    * /layouts
     
 * ==> maybe add a check to see if useref worked properly or force correct line endings (?)
 
@@ -11,11 +16,7 @@
     * enable arrays and objects to be passed
     * enable json files to be passed and parsed
 
-* redefine folder structure 
-    * /pages
-    * /components
-    * /scaffolding
-    * /layouts
+* update watch tasks to match new folder structure
 
 * clean up tasks with /lib folder and imports
 
