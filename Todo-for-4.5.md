@@ -14,10 +14,9 @@
     * /layouts
 * DONE: update watch tasks to match new folder structure
     
-* create custom partial helper {{include partialname multipleVariables}} -- issue on github opened
+* create custom partial helper {{include partialname multipleVariables}} !! needs to have the same context, variables, and functionality as using {{> partialName }}
     * enable arrays and objects to be passed
     * enable json files to be passed and parsed
-* !! needs to have the same context, variables, and functionality as using {{> partialName }}
 
 * clean up tasks with /lib folder and imports
 
