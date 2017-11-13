@@ -15,7 +15,7 @@
 * DONE: update watch tasks to match new folder structure
 * DONE: Think about using frontmatter to extract YAML/JSON from pages header for meta information
     
-* create custom partial helper {{include partialname multipleVariables}} !! needs to have the same context, variables, and functionality as using {{> partialName }}
+* PREPARED: create custom partial helper {{include partialname multipleVariables}} !! needs to have the same context, variables, and functionality as using {{> partialName }}
     * enable arrays and objects to be passed
 
 * clean up tasks with /lib folder and imports
