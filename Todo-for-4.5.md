@@ -13,6 +13,7 @@
     * /scaffolding
     * /layouts
 * DONE: update watch tasks to match new folder structure
+* DONE: Think about using frontmatter to extract YAML/JSON from pages header for meta information
     
 * create custom partial helper {{include partialname multipleVariables}} !! needs to have the same context, variables, and functionality as using {{> partialName }}
     * enable arrays and objects to be passed
@@ -21,8 +22,6 @@
 * clean up tasks with /lib folder and imports
 
 * fix performance issue in handlebars task -> create hb stream partials only once or on changes
-
-* Think about using frontmatter to extract YAML/JSON from pages header for meta information
 
 * image tasks, font tasks, ...? need to be distributed for each component (analog to js and css)
 
