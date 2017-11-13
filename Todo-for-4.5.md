@@ -28,5 +28,7 @@
 * change dependencies between /resources and /component folders, or at least change configuration of multiple resource folders
 
 * move icons to svg folder, adjust icon creation task
+* TO DISCUSS: icons vs. svg - should not be in same folder because of font creation
+* ==> add svg folder and copy tasks for /icons and /svg
 
 * move configuration to js folder, remove _mock folder
