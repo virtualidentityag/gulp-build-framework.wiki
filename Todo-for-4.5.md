@@ -22,7 +22,7 @@
 
 * fix performance issue in handlebars task -> create hb stream partials only once or on changes
 
-* use same handlebars helper for static templating and dynamic templating
+* use same handlebars helpers for static templating and dynamic templating
 
 Timo:we can do that in 5.1 no structural change so low prio in my oppinion for 5.0
 
