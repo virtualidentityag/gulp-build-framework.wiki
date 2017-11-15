@@ -20,15 +20,16 @@
 
 * clean up tasks with /lib folder and imports
 
-* fix performance issue in handlebars task -> create hb stream partials only once or on changes
-
 * use same handlebars helpers for static templating and dynamic templating
 
-Timo:we can do that in 5.1 no structural change so low prio in my oppinion for 5.0
+Timo: we can do that in 5.1 no structural change so low prio in my oppinion for 5.0
 
 * image tasks, font tasks, ...? need to be distributed for each component (analog to js and css)
 
 * change dependencies between /resources and /component folders, or at least change configuration of multiple resource folders
+
+* fix performance issue in handlebars task -> create hb stream partials only once or on changes
+
 
 Timo: what is the need for this task?
 
