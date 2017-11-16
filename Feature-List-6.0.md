@@ -8,3 +8,4 @@
 * Add test folder and testing demos to each component
 * Extract AST from handlebars template and create schema file
 * Tests for the build process
+* Gulp task speed tuning, see https://github.com/gulpjs/gulp/issues/632
