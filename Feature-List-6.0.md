@@ -1,4 +1,4 @@
-# Just a reminder list for (possible) upcoming features in 6.0, no prio yet
+## Just a reminder list for (possible) upcoming features in 6.0, no prio yet
 
 * Grid-Automater
 * New Indexr with "injected" navigation 
