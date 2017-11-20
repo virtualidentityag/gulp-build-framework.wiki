@@ -40,3 +40,5 @@ Timo: shouldnt we think about moving icons inside of the components folder? it i
 * move configuration to js folder, remove _mock folder -- TO DISCUSS: practicality for backend when copying resources
 
 Timo: Where should _mocks be placed in the future? I see _mock is not the best place for configuration.js but js isnt a good solution too. Our "agreement" with backend vendors is: "you are not allowed to change anything in resources folders" if we have to saye "you are not allwed to change anything in resources, but configuration.js" it will weaken our "rules".
+
+* Add /browserMatrix.json to indexr tasks' data object
