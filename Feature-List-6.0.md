@@ -9,3 +9,4 @@
 * Extract AST from handlebars template and create schema file
 * Tests for the build process
 * Gulp task speed tuning, see https://github.com/gulpjs/gulp/issues/632
+* Getting started Tutorial / Page -> Target new users to get started extremly fast and painless. Maybe only a link  to an external page inside Indexrs' index.html for Developers
